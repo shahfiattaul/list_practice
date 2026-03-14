@@ -1,0 +1,32 @@
+#list practice - gradebook
+
+last_semester_gradebook = [["politics", 80], ["latin", 96], ["dance", 97], ["architecture", 65]]
+
+# list for subject and grades 
+subjects = ["physics", "calculus", "poetry", "history"]
+grades = [98, 97, 85, 88]
+
+# created a two-dimensional list
+gradebook = [
+  ["physics", 98],
+  ["calculus", 97],
+  ["poetry", 85],
+  ["history", 88],
+]
+
+# grade came in for cs and visual arts. 
+gradebook.append(["computer science", 100])
+gradebook.append(["visual arts", 93])
+
+# instructor made a mistake grading extra 5 points for visual arts class
+gradebook[-1][-1] = 87
+
+#removing numerical grade and adding pass and fail for poetry class
+gradebook[2].remove(85)
+gradebook[2].append("Pass")
+
+print(gradebook)
+
+#combining grades from last and this semester
+full_gradebook = last_semester_gradebook + gradebook 
+print(full_gradebook) 
